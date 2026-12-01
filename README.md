@@ -1,3 +1,6 @@
+## Live Demo
+
+[Click here to try the application](https://vbluns62mbmrce2nqevrs3.streamlit.app/)
 # Number Guessing Game & Word Counter
 
 ## Project Overview
